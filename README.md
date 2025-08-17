@@ -3,6 +3,7 @@
 </div>
 
 # G-Search MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jae-jae/g-search-mcp)](https://archestra.ai/mcp-catalog/jae-jae__g-search-mcp)
 
 A powerful MCP server for Google search that enables parallel searching with multiple keywords simultaneously.
 
