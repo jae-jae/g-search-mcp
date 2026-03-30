@@ -19,6 +19,10 @@ A powerful MCP server for Google search that enables parallel searching with mul
 - **Structured Data**: Returns structured search results in JSON format for easy processing and analysis
 - **Configurable Parameters**: Supports various parameter configurations such as search result limits, timeout settings, locale settings, etc.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jae-jae-g-search-mcp).
+
 ## Quick Start
 
 Run directly with npx:
